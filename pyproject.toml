@@ -1,0 +1,22 @@
+[project]
+name = "ocr-demo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "google-genai>=1.75.0",
+    "streamlit>=1.57.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "W", "N", "B", "A"]
+ignore = ["E501", "I001", "F401"]
+
+[tool.ruff.format]
+quote-style = "single"
+indent-style = "space"
